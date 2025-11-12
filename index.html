@@ -1,0 +1,55 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <title>zipo card 1.0.com.mz</title>
+  <style>
+    body{ font-family: Arial, sans-serif; max-width:900px; margin:2rem auto; }
+    input, button{ padding:8px; margin:6px 0; width:100%; box-sizing:border-box; }
+    .card{ border:1px solid #2b18ddff; padding:12px; border-radius:8px; margin-bottom:12px solid #1ac014ff; }
+  </style>
+</head>
+<body>
+  <h1>Zipo Card 💳</h1>
+
+  <div class="card">
+   <h3>Registar</h3>
+    <input id="regName" placeholder="Nome completo" />
+    <input id="regEmail" placeholder="Email" />
+    <input id="regPhone" placeholder="Telefone" />
+    <input id="regPassword" placeholder="Senha" type="password" />
+    <button id="btnRegister">Registar (cria cartão automaticamente)</button>
+    <pre id="regResult"></pre>
+  </style>
+  </div>
+
+  <div class="card">
+    <h3>Entrar</h3>
+    <input id="loginEmail" placeholder="Email" />
+    <input id="loginPassword" placeholder="Senha" type="password" />
+    <button id="btnLogin">Entrar</button>
+    <pre id="loginResult"></pre>
+  </div>
+
+  <div class="card">
+    <h3>Detalhes do cartão do utilizador</h3>
+    <button id="btnMyCard">Ver meu cartão 💳</button>
+    <pre id="myCard"></pre>
+  </div>
+
+  <div class="card">
+    <h3>Depositar via M-Pesa (STK Push)</h3>
+    <input id="cardIdMpesa" placeholder="Card ID (ou use seu cartão padrão)" />
+    <input id="phoneMpesa" placeholder="Telefone (ex: 84/85... ou 86/87...)" />
+    <input id="amountMpesa" placeholder="Valor (ex: 10MT)" />
+    <button id="mpesaPush">Iniciar STK Push (autenticado)</button>
+    <pre id="mpesaResult"></pre>
+  </div>
+<h4>Dedicado aos jovens</h4>
+<h5>Faça seus pagamentos com cegurança.</h5>
+<h6>Criado por Alige de Morais Júnior</h6>
+      <h7> © Um Moçambique Melhor 2025 🙌</h7>
+
+  <script src="app.js"></script>
+</body>
+</html>
